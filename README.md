@@ -1,1 +1,4 @@
 # Tugas3-Week5-F1D02310019
+
+
+Sistem ini merupakan aplikasi **Notepad sederhana berbasis PySide6** yang dirancang untuk membantu pengguna dalam membuat, mengedit, dan menyimpan dokumen teks secara mudah melalui antarmuka GUI. Aplikasi ini menggunakan struktur utama **QMainWindow** yang dilengkapi dengan MenuBar, Toolbar, dan StatusBar untuk navigasi yang lebih terorganisir. Pengguna dapat melakukan berbagai operasi seperti membuka file, menyimpan file, mengedit teks (cut, copy, paste), serta mencari dan mengganti kata menggunakan dialog khusus. Selain itu, sistem ini juga mendukung pengaturan tampilan seperti pemilihan font dan fitur word wrap, serta memberikan notifikasi jika terdapat perubahan yang belum disimpan. Dengan tambahan styling menggunakan QSS, tampilan aplikasi menjadi lebih modern dan nyaman digunakan.
